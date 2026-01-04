@@ -1,0 +1,7 @@
+{
+  "name": "智办清单",
+  "description": "一个支持智能解析、循环提醒和日历视图的高级中文待办事项应用。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
